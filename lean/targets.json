@@ -9,5 +9,36 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261210-092358-A2EF-GajdzicaVisserZakarczemnyZmijaRectanglePartitionError",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Prove the following quantitative bound for the fixed-width convergence in §6(1). For every integer $m\\ge 1$, there exist a real constant $C_m>0$ and an integer $N_m\\ge m$ such that for every integer $n\\ge N_m$,\n\n$$0\\le 1-\\frac{p(m,n)}{U_m(mn)}\\le \\frac{C_m\\log(2n)}{\\sqrt n}.$$",
+          "title": "Effective fixed-width error bound for rectangle partitions (Gajdzica–Visser–Zakarczemny–Żmija, §6(1))",
+          "value": "The bound quantifies how closely the generating-product count $U_m(mn)$ approximates the count of multisets that actually tile the rectangle at each fixed width."
+        },
+        "zh": {
+          "statement": "证明第 6 节第 (1) 项中固定宽度收敛率的如下定量上界。对每个整数 $m\\ge 1$，都存在实常数 $C_m>0$ 和整数 $N_m\\ge m$，使每个整数 $n\\ge N_m$ 都满足\n\n$$0\\le 1-\\frac{p(m,n)}{U_m(mn)}\\le \\frac{C_m\\log(2n)}{\\sqrt n}.$$",
+          "title": "矩形分割的固定宽度有效误差上界（Gajdzica–Visser–Zakarczemny–Żmija，第 6 节第 (1) 项）",
+          "value": "这个界量化了固定宽度时，用生成乘积计数 $U_m(mn)$ 近似真正能铺满矩形的多重集数所产生的误差。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Krystian Gajdzica",
+          "Robin Visser",
+          "Maciej Zakarczemny",
+          "Błażej Żmija"
+        ],
+        "locator": "§6(1), first clause, printed p. 16 (PDF p. 16). Fixed-width bound registered for the rate of p(m,n)/U_m(mn) → 1.",
+        "path": "README.md",
+        "prior_credit": "Gajdzica, Visser, Zakarczemny, and Żmija prove the qualitative packing ratio in Theorem 4.1 and pose its rate in §6(1). The cited TrureTuring note, adapted from loning’s public proof, gives an effective exponential packing bound and explicitly derives the registered weaker bound in §2. This is a written proof.",
+        "revision": "25437841ef6d4021678ee136283dbf28f1a20b22",
+        "sha256": "fcb88bbc4837512d860d3bf5879c180ba428834cb52009a5eaa511734fccbd81"
+      },
+      "state": "preparing",
+      "target_digest": "1e8f4d874e87d3186eb1b55c1528ca43cdbcb0b54920d41fadd44dbbb5cba44c"
+    }
+  }
 }
